@@ -5,7 +5,7 @@
   "description": "Adversarial multi-app test: hard-binds TCP 3000 ignoring platform PORT",
   "main": "server.js",
   "scripts": {
-    "build": "node -e \"console.log('noop build for velocity')\"",
+    "build": "node server.js",
     "start": "node server.js",
     "dev": "node server.js"
   },
